@@ -1,4 +1,5 @@
 Welcome to the MVCMovie wiki!
+
 1: What method in what class gets called when you run your application and it displays its first page?
 When we run the application and it displays its first page it call the class index in home controller.
 
