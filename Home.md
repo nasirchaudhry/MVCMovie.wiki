@@ -9,7 +9,7 @@ Port # 50303
 3: What methods get called when you click on the "About" and "Contact" menu items?
 Function about and function contact been called when we click on About or Contact hyperlink.
 
-**## PART TWO: ADDING A CONTROLLER**
+**PART TWO: ADDING A CONTROLLER**
 1: Explain the default route in an MVC application (controller, action, id). Give an example controller name, action name and a parameter.
 The default URL routing logic used by ASP.NET MVC uses a format like this to determine what code to invoke: url: "{controller}/{actionname}/{parameters}, defaults: new { controller = "Home", action = "Index", id = "UrlParameter.Optional"}
 
@@ -31,7 +31,7 @@ In second way we could add a route to pass both the name and numtimes in paramet
            url: "{controller}/{action}/{name}/{id}"
     	);
 
-## **PART THREE: ADDING A VIEW**
+**PART THREE: ADDING A VIEW**
 1: In shared view the text implemented in only one place in the project, but it appears on every page in the application. 
 I used a file called layout page which is in the shared folder that all other pages use.
 
